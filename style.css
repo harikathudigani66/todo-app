@@ -1,0 +1,11 @@
+body{background:#f0e6ff;font-family:Arial;display:flex;justify-content:center;padding:30px}
+.box{background:white;width:400px;padding:25px;border-radius:15px;box-shadow:0 5px 15px #ccc}
+h1{text-align:center;color:#7c3aed}
+.input-row{display:flex;gap:10px;margin:15px 0}
+.input-row input{flex:1;padding:10px;border:1px solid #ddd;border-radius:8px}
+.input-row button{background:#7c3aed;color:white;border:none;padding:10px 18px;border-radius:8px;cursor:pointer}
+.filters{text-align:center;margin-bottom:10px}
+.filters button{margin:3px;padding:6px 12px;border-radius:15px;border:1px solid #7c3aed;background:white;cursor:pointer}
+li{list-style:none;background:#f9f5ff;padding:10px;margin:6px 0;border-radius:8px;display:flex;justify-content:space-between;align-items:center}
+li.done span{text-decoration:line-through;color:gray}
+li button{background:red;color:white;border:none;padding:5px 10px;border-radius:5px;cursor:pointer}
